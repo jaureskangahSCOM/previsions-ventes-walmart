@@ -1,0 +1,7 @@
+# Raw data (Kaggle licence: do not redistribute)
+data/
+
+# Generated files
+.ipynb_checkpoints/
+__pycache__/
+*.png
