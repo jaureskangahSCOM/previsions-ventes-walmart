@@ -11,6 +11,8 @@ The `train.csv` file is not included in this repository. To get it:
 2. Download the data.
 3. Place `train.csv` in the `data/` folder.
 
+**[View the full notebook with results on nbviewer](https://nbviewer.org/github/jaureskangahSCOM/previsions-ventes-walmart/blob/main/notebooks/analyse_previsions.ipynb)**
+
 ## Contents
 
 - `notebooks/analyse_previsions.ipynb`: full step-by-step analysis, with explanations.
